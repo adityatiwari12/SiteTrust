@@ -1,0 +1,85 @@
+{
+    "app_name": "SiteTrust Bharat",
+    "common": {
+        "ok": "OK",
+        "cancel": "Cancel",
+        "save": "Save",
+        "delete": "Delete",
+        "confirm": "Confirm",
+        "back": "Back",
+        "next": "Next",
+        "done": "Done",
+        "loading": "Loading...",
+        "error": "Error",
+        "success": "Success",
+        "retry": "Retry",
+        "offline": "Offline Mode",
+        "syncing": "Syncing...",
+        "sync_complete": "Sync Complete"
+    },
+    "roles": {
+        "labour": "Labour",
+        "thekedaar": "Contractor",
+        "engineer": "Engineer"
+    },
+    "dpr": {
+        "title": "Daily Progress",
+        "capture_photo": "Capture Photo",
+        "select_zone": "Select Work Zone",
+        "select_task": "Select Task",
+        "add_notes": "Add Notes (Optional)",
+        "photo_captured": "Photo Captured Successfully",
+        "location_captured": "Location Recorded",
+        "no_location": "Location Not Available",
+        "saved": "Progress Saved",
+        "history_title": "DPR History",
+        "no_reports": "No reports found",
+        "add_more": "Add More Photos"
+    },
+    "attendance": {
+        "title": "Attendance",
+        "check_in": "Check In",
+        "check_out": "Check Out",
+        "select_worker": "Select Worker",
+        "capture_photo": "Capture Photo",
+        "already_checked_in": "Already Checked In",
+        "already_checked_out": "Already Checked Out",
+        "success": "Attendance Recorded"
+    },
+    "material": {
+        "title": "Material Flow",
+        "issue": "Issue",
+        "accept": "Accept",
+        "consume": "Consume",
+        "waste": "Waste",
+        "select_material": "Select Material",
+        "enter_quantity": "Enter Quantity",
+        "select_zone": "Select Zone",
+        "saved": "Transaction Saved"
+    },
+    "naksha": {
+        "title": "Drawings",
+        "download": "Download",
+        "view": "View",
+        "delete": "Delete",
+        "downloaded": "Available Offline",
+        "not_downloaded": "Download for Offline",
+        "downloading": "Downloading..."
+    },
+    "sync": {
+        "title": "Sync Data",
+        "pending": "Pending Sync",
+        "last_sync": "Last Synced",
+        "sync_now": "Sync Now",
+        "no_internet": "No Internet Connection",
+        "sync_failed": "Sync Failed",
+        "items_pending": "items pending"
+    },
+    "errors": {
+        "photo_invalid": "Invalid Photo",
+        "photo_too_large": "Photo Too Large",
+        "location_failed": "Could Not Get Location",
+        "save_failed": "Save Failed",
+        "network_error": "Network Error"
+    }
+}

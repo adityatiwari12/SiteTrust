@@ -1,0 +1,85 @@
+{
+    "app_name": "साइटट्रस्ट भारत",
+    "common": {
+        "ok": "ठीक है",
+        "cancel": "रद्द करें",
+        "save": "सहेजें",
+        "delete": "हटाएं",
+        "confirm": "पुष्टि करें",
+        "back": "वापस",
+        "next": "आगे",
+        "done": "पूर्ण",
+        "loading": "लोड हो रहा है...",
+        "error": "त्रुटि",
+        "success": "सफलता",
+        "retry": "पुनः प्रयास",
+        "offline": "ऑफ़लाइन मोड",
+        "syncing": "सिंक हो रहा है...",
+        "sync_complete": "सिंक पूर्ण"
+    },
+    "roles": {
+        "labour": "मजदूर",
+        "thekedaar": "ठेकेदार",
+        "engineer": "इंजीनियर"
+    },
+    "dpr": {
+        "title": "दैनिक प्रगति",
+        "capture_photo": "फोटो लें",
+        "select_zone": "कार्य क्षेत्र चुनें",
+        "select_task": "कार्य चुनें",
+        "add_notes": "नोट्स जोड़ें (वैकल्पिक)",
+        "photo_captured": "फोटो सफलतापूर्वक ली गई",
+        "location_captured": "स्थान रिकॉर्ड किया गया",
+        "no_location": "स्थान उपलब्ध नहीं",
+        "saved": "प्रगति सहेजी गई",
+        "history_title": "दैनिक रिपोर्ट इतिहास",
+        "no_reports": "कोई रिपोर्ट नहीं मिली",
+        "add_more": "और फोटो जोड़ें"
+    },
+    "attendance": {
+        "title": "उपस्थिति",
+        "check_in": "चेक इन",
+        "check_out": "चेक आउट",
+        "select_worker": "मजदूर चुनें",
+        "capture_photo": "फोटो लें",
+        "already_checked_in": "पहले से चेक इन",
+        "already_checked_out": "पहले से चेक आउट",
+        "success": "उपस्थिति दर्ज की गई"
+    },
+    "material": {
+        "title": "सामग्री प्रवाह",
+        "issue": "जारी करें",
+        "accept": "स्वीकार करें",
+        "consume": "उपयोग करें",
+        "waste": "बर्बादी",
+        "select_material": "सामग्री चुनें",
+        "enter_quantity": "मात्रा दर्ज करें",
+        "select_zone": "क्षेत्र चुनें",
+        "saved": "लेनदेन सहेजा गया"
+    },
+    "naksha": {
+        "title": "नक्शे",
+        "download": "डाउनलोड करें",
+        "view": "देखें",
+        "delete": "हटाएं",
+        "downloaded": "ऑफ़लाइन उपलब्ध",
+        "not_downloaded": "ऑफ़लाइन के लिए डाउनलोड करें",
+        "downloading": "डाउनलोड हो रहा है..."
+    },
+    "sync": {
+        "title": "डेटा सिंक करें",
+        "pending": "सिंक लंबित",
+        "last_sync": "अंतिम सिंक",
+        "sync_now": "अभी सिंक करें",
+        "no_internet": "इंटरनेट कनेक्शन नहीं",
+        "sync_failed": "सिंक विफल",
+        "items_pending": "आइटम लंबित"
+    },
+    "errors": {
+        "photo_invalid": "अमान्य फोटो",
+        "photo_too_large": "फोटो बहुत बड़ी",
+        "location_failed": "स्थान प्राप्त नहीं हो सका",
+        "save_failed": "सहेजना विफल",
+        "network_error": "नेटवर्क त्रुटि"
+    }
+}
